@@ -1,0 +1,7 @@
+[
+  {"name": "details", "type": "STRING", "mode": "NULLABLE"},
+  {"name": "previous_hash", "type": "STRING", "mode": "NULLABLE"},
+  {"name": "signature", "type": "STRING", "mode": "NULLABLE"},
+  {"name": "hash", "type": "STRING", "mode": "NULLABLE"}
+]
+
